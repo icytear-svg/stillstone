@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.blend*
+*.exr
+*.npy
+*.tif
+*.mp4
+*.json
+*.env
+plates/
+filtered/
