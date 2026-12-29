@@ -219,5 +219,5 @@ Txllxt TxllxT · CC BY-SA 4.0
 
 - 本版配乐《石上年轮》和铅笔、石头、木架、金属等拟音由 OpenAI Sound 分别生成，另行剪辑、对齐和混音。建造段与飞行段共用新的 160 秒音轨。
 - 字幕使用 Noto Serif SC、Baskerville 和 Constantia。字库未随项目分发。
-- [Blender 4.5 LTS / Cycles](https://www.blender.org/download/lts/4-5/)、[Python](https://www.python.org/)、[NumPy](https://numpy.org/)、[OpenCV](https://opencv.org/)、[OpenEXR](https://openexr.com/)、[Pillow](https://python-pillow.org/)、[FFmpeg](https://ffmpeg.org/)。使用 Codex 辅助编程和编校，封面以本片静帧为参考，由 OpenAI 图像生成工具辅助设计。
+- [Blender 4.5 LTS / Cycles](https://www.blender.org/releases/4-5/)、[Python](https://www.python.org/)、[NumPy](https://numpy.org/)、[OpenCV](https://opencv.org/)、[OpenEXR](https://openexr.com/)、[Pillow](https://python-pillow.org/)、[FFmpeg](https://ffmpeg.org/)。使用 Codex 辅助编程和编校，封面以本片静帧为参考，由 OpenAI 图像生成工具辅助设计。
 - 本页只说明使用来源与改动。各项授权分别适用，本仓库的代码许可证不涵盖影片、音频、字体、地图、第三方模型和原图。

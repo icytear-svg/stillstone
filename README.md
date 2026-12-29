@@ -4,6 +4,8 @@
 
 Camera-aware temporal filtering, match-cut checks and a registered dissolve for architectural animation. Extracted and generalized from the 160-second Blender short *Light & Stone*.
 
+**观看《光与石》**　[哔哩哔哩](https://www.bilibili.com/video/BV1yY2uzeEq1/)　·　[抖音](https://www.douyin.com/video/7724783769453989161)
+
 [《光与石》制作手记](docs/FILM.zh-CN.md)　·　[参考影像、模型与署名](docs/SOURCES.md)　·　[MIT](LICENSE)
 
 入夜的石塔，单看每一帧都很好。播放起来，釉瓷、叶尖和广场却会跳。我们用相机姿态和每一帧的深度，把同一块石头在相邻画面里的样本找回来。这个小仓库提供三个可以单独复用的部分。
